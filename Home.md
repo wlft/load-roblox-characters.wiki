@@ -1,0 +1,1 @@
+Everything is detailed here: https://gitbook.wolfite.dev/lrc/load-roblox-characters-4
